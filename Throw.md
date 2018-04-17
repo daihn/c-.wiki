@@ -8,8 +8,8 @@ if(!file_out)
 
 demo2
 <pre>
-#include \<iostream\>
-#include \<stdlib.h\>
+#include \"iostream\"
+#include \"stdlib.h\"
 
 double fuc(double x, double y)                      //定义函数
 {
